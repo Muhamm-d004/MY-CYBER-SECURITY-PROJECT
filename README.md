@@ -3,7 +3,7 @@
 A hands-on Security Operations Center (SOC) lab built on **Wazuh 4.7.5**. It covers agent deployment, file integrity monitoring, brute force detection, VirusTotal and Windows Defender integration, Windows Registry monitoring, and beginner threat hunting, with an incident response write-up.
 
 **Author:** Badamasi Muntaka Muhammad
-**Program:** Spectrazex SOC Analyst Training (Tasks 2 to 4)
+
 
 ---
 
