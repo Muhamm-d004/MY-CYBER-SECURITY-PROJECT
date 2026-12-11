@@ -65,9 +65,9 @@ A hands-on Security Operations Center (SOC) lab built on **Wazuh 4.7.5**. It cov
 
 <!-- TODO: add the exact config snippets you used (syscheck directories, registry_key, VirusTotal integration block, Defender localfile). -->
 
-<img src="screenshots/agent-status.png" alt="Agent Status" width="800">
+<img src="agent-status.png" alt="Agent Status" width="800">
 
-<img src="screenshots/dashboard.png" alt="Dashboard" width="800">
+<img src="dashboard.png" alt="Dashboard" width="800">
 
 ---
 
@@ -86,7 +86,7 @@ A hands-on Security Operations Center (SOC) lab built on **Wazuh 4.7.5**. It cov
 
 **Analysis:** Repeated failed logons against the same account in a short window match the brute force pattern. The source being loopback confirms this was a controlled local test rather than a real external attacker. The dashboard recorded 6 authentication failures against 321 successes in the monitored period.
 
-<img src="screenshots/brute-force.png" alt="Brute Force" width="800">
+<img src="brute-force.png" alt="Brute Force" width="800">
 
 ### 2. File Integrity Monitoring (FIM)
 
@@ -102,7 +102,7 @@ A hands-on Security Operations Center (SOC) lab built on **Wazuh 4.7.5**. It cov
 
 **Analysis:** FIM captured the full file lifecycle (create, modify, delete) with timestamps, file paths and the acting user. This is the same telemetry used to detect ransomware encryption, tampering with sensitive files and data staging.
 
-<img src="screenshots/fim.png" alt="Fim" width="800">
+<img src="fim.png" alt="Fim" width="800">
 
 ### 3. VirusTotal Integration
 
@@ -118,7 +118,7 @@ The Wazuh VirusTotal module looks up file hashes whenever syscheck detects a new
 
 <!-- TODO: re-run this test with a valid EICAR file (real SHA-256 starts with 275a021b...), then replace the table above with the real detection ratio and add a new screenshot. -->
 
-<img src="screenshots/virustotal.png" alt="Virustotal" width="800">
+<img src="virustotal.png" alt="Virustotal" width="800">
 
 ### 4. Windows Defender Integration
 
@@ -135,9 +135,9 @@ The Wazuh VirusTotal module looks up file hashes whenever syscheck detects a new
 
 <!-- TODO: the alert shows "software ()" with an empty name. Open the full log (data.win.eventdata) and add the actual threat name here. -->
 
-<img src="screenshots/defender-detection.png" alt="Defender Detection" width="800">
+<img src="defender-detection.png" alt="Defender Detection" width="800">
 
-<img src="screenshots/defender-wazuh-alert.png" alt="Defender Wazuh Alert" width="800">
+<img src="defender-wazuh-alert.png" alt="Defender Wazuh Alert" width="800">
 
 ### 5. Windows Registry Monitoring
 
@@ -153,9 +153,9 @@ The Wazuh VirusTotal module looks up file hashes whenever syscheck detects a new
 
 **Analysis:** Registry changes are a common persistence and defense evasion vector (Run keys, services, security settings). Monitoring a test key proved the pipeline works end to end, from the change on the endpoint to the alert with full context.
 
-<img src="screenshots/registry-editor.png" alt="Registry Editor" width="800">
+<img src="registry-editor.png" alt="Registry Editor" width="800">
 
-<img src="screenshots/registry-alert.png" alt="Registry Alert" width="800">
+<img src="registry-alert.png" alt="Registry Alert" width="800">
 
 ### 6. Threat Hunting
 
@@ -170,9 +170,9 @@ Used the Wazuh **MITRE ATT&CK** dashboard with filters on `agent.id: 003` and `r
 
 <!-- TODO: confirm the MITRE technique shown in the alert's rule.mitre.* fields before listing one. T1204 (User Execution) was used in the original report; only keep it if the alert displays it. -->
 
-<img src="screenshots/threat-hunting-filter.png" alt="Threat Hunting Filter" width="800">
+<img src="threat-hunting-filter.png" alt="Threat Hunting Filter" width="800">
 
-<img src="screenshots/alert-details.png" alt="Alert Details" width="800">
+<img src="alert-details.png" alt="Alert Details" width="800">
 
 ---
 
