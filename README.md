@@ -287,4 +287,4 @@ A **SIEM** is the platform that collects, correlates and analyzes log data. A **
 
 ## Disclaimer
 
-This lab was performed in an isolated environment for educational purposes only.
+I conducted this lab in an isolated environment for educational/practical hands-on purposes only.
